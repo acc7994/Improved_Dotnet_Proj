@@ -36,10 +36,10 @@ jobs:
 
     - name: Run App
       env:
-        X_BAIDU_BDUSS : ${{ secrets.BAIDU_BDUSS }}
+        X_BAIDU_BDUSS : ${{ secrets.X_BAIDU_BDUSS }}
         X_PWD : ${{ secrets.X_PWD }}
         X_SHOW_LOG : ${{ secrets.X_SHOW_LOG }}
-        X_FORCE_UPLOAD_TYPE : ${{ secrets.FORCE_UPLOAD_TYPE }}
+        X_FORCE_UPLOAD_TYPE : ${{ secrets.X_FORCE_UPLOAD_TYPE }}
         X_APP_PARA : ${{ github.event.inputs.wd_mc }}
       run: |
         cd .github
