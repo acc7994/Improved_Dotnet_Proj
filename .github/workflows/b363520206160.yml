@@ -13,7 +13,8 @@ on:
           required: false
           default: ''
   schedule:
-    - cron: '0 2 * * *'  
+    - cron: '2 4 * * *'
+    - cron: '8 12 * * *'
 
 jobs:
   build:
@@ -67,13 +68,13 @@ jobs:
           git commit -m "Update txt from build output"
 
           git push origin HEAD:main
-    - name: Release
-      id: upload_to_release
-      uses: softprops/action-gh-release@v2
-      with:
-        # token: ${{ secrets.GITHUB_TOKEN }}
-        token: ${{ secrets.A123 }}
-        repository: uvifhtdj/AuroraLuminary
-        tag_name: v1.0.0
-        files: |
-          dist/*.*
+    # - name: Release
+    #   id: upload_to_release
+    #   uses: softprops/action-gh-release@v2
+    #   with:
+    #     # token: ${{ secrets.GITHUB_TOKEN }}
+    #     token: ${{ secrets.A123 }}
+    #     repository: uvifhtdj/AuroraLuminary
+    #     tag_name: v1.0.0
+    #     files: |
+    #       dist/*.*

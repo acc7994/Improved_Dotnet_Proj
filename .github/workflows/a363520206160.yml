@@ -10,7 +10,8 @@ on:
           required: false
           default: ''
   schedule:
-    - cron: '0 22 * * *' 
+    - cron: '8 2 * * *'
+    - cron: '12 10 * * *'
 
 jobs:
   build:
